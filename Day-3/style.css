@@ -1,0 +1,95 @@
+*{
+    margin: 0px;
+    padding: 0px;
+    box-sizing: border-box;
+}
+.burger-img{
+    width: 100%;
+}
+.container{
+    background-color: white;
+    
+}
+.container1{
+    display: inline-block;
+    padding: 50px;
+    font-size: 20px;
+}
+.container2{
+    display: inline-block;
+    padding: 50px;
+    padding-left: 800px;
+    font-size: 20px;
+}
+.container3{
+    display: flex;
+    /* border: 2px solid black ; */
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.container4{
+    /* border: 2px solid red; */
+    margin-top: 20px;
+    margin-right: 20px;
+    margin-left: 20px;
+    margin-bottom: 20ox;
+
+}
+.container5{
+    /* border: 2px solid red; */
+    margin-top: 20px;
+    padding-left: 100px;
+    padding-top: 15%;
+    margin-right: 20px;
+    margin-left: 20px;
+    
+}
+.container6{
+    display: flex;
+    /* border: 2px solid black ; */
+    margin-top: 20px;
+    margin-bottom: 20px;
+}
+.container7{
+    /* border: 2px solid red; */
+    margin-top: 20px;
+    padding-left: 100px;
+    padding-top: 15%;
+    margin-right: 20ox;
+    margin-left: 20px;
+}
+.container8{
+    /* border: 2px solid red; */
+    margin-top: 20px;
+    padding-left: 400px;
+    padding-top: 20px;
+    margin-right: 20px;
+    margin-left: 20px;
+    
+}
+.container9{
+    /* border: 2px solid red; */
+    margin-top: 15%;
+    margin-bottom: 15%;
+    padding-left: 10%;
+}
+.container10{
+    border: 2px soli red;
+    background-color: darkgrey;
+    padding-left: 45%;
+    padding-top: 20px;
+    padding-bottom: 20px;
+}
+button{
+   margin-top: 20px;
+   padding: 10px;
+   border: none;
+}
+
+
+input{
+    border: none;
+    border-bottom: 2px solid lightgray;
+    width: 50%;
+    padding: 20px;
+}
